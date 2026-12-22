@@ -5,7 +5,7 @@ import { fileURLToPath, URL } from 'node:url';
 // https://vitejs.dev/config/
 export default defineConfig({
   // GitHub Pages project-site URL: https://<user>.github.io/Portfolio/
-  base: '/Portfolio/',
+   base: '/My-Portfolio/',
   plugins: [react()],
   resolve: {
     alias: {
